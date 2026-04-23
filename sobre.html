@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre | Criadores de Riqueza</title>
+  <meta
+    name="description"
+    content="Conheça a trajetória de Tatiana Campos e a proposta da Criadores de Riqueza."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-bg"></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Criadores de Riqueza">
+      <span class="brand-mark">TC</span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="cursos.html">Cursos</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+
+    <div class="auth-summary">
+      <span id="auth-status">Login</span>
+      <button id="auth-trigger" class="pill-button" type="button">Entrar</button>
+    </div>
+  </header>
+
+  <main class="about-main">
+    <section class="about-page-hero">
+      <div class="about-photo-panel">
+        <img src="imagens/nova.png" alt="Tatiana Campos">
+      </div>
+
+      <article class="about-text-panel">
+        <h1 class="about-page-title">SOBRE MIM</h1>
+
+        <div class="about-page-copy">
+          <p>
+            Sou educadora financeira, mentora e escritora, com mais de 25 anos de
+            experiência no mercado financeiro. Atuei nos principais bancos do país
+            como BankBoston, Citibank, Banco Safra, Santander, XP, entre outros, e
+            estive à frente da gestão de mais de 500 milhões de reais em investimentos.
+          </p>
+          <p>
+            Idealizadora da empresa Criadores de Riqueza, desenvolvi o método MFV,
+            que já transformou a vida de mais de 450 pessoas.
+          </p>
+          <p>
+            Como autora de 10 livros, integro educação financeira, espiritualidade e
+            autoconhecimento, inspirando milhares de pessoas a vencerem a procrastinação,
+            organizarem suas finanças e criarem riqueza com propósito e renda extra.
+          </p>
+          <p>
+            Sou formada em Letras, Marketing, Psicologia Integrada às Finanças, PNL e
+            Terapia Cristã, e atualmente cursando Psicologia para aprofundar ainda mais
+            meus estudos sobre o comportamento humano.
+          </p>
+          <p>
+            Minha missão é unir conhecimento técnico e psicologia para ajudar pessoas a
+            romperem crenças limitantes e alcançarem equilíbrio financeiro, emocional e espiritual.
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div id="auth-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close-modal="true" aria-label="Fechar">x</button>
+
+      <div class="modal-intro">
+        <p class="eyebrow eyebrow-wine">ACESSO</p>
+        <h2 id="auth-title">Entre ou crie sua conta</h2>
+        <p id="auth-course-message" class="modal-text">
+          Faça login para acessar o ambiente de cursos.
+        </p>
+      </div>
+
+      <div class="tabs">
+        <button id="login-tab" class="tab-button is-active" type="button">Entrar</button>
+        <button id="register-tab" class="tab-button" type="button">Criar conta</button>
+      </div>
+
+      <form id="auth-form" class="auth-form">
+        <label>
+          <span>Nome</span>
+          <input id="name-input" name="name" type="text" placeholder="Seu nome completo">
+        </label>
+        <label>
+          <span>E-mail</span>
+          <input id="email-input" name="email" type="email" placeholder="voce@email.com" required>
+        </label>
+        <label>
+          <span>Senha</span>
+          <input id="password-input" name="password" type="password" placeholder="Digite sua senha" required>
+        </label>
+
+        <p id="auth-feedback" class="auth-feedback" aria-live="polite"></p>
+
+        <button id="auth-submit" class="submit-button" type="submit">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
